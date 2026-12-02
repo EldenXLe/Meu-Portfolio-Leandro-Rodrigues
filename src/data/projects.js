@@ -54,7 +54,7 @@ const projects = [
     title: "Pokédex",
     kind: "PokéAPI",
     description:
-      "Lista paginada de Pokémon com detalhes e cadeia de evolução, em JavaScript puro consumindo a PokéAPI.",
+      "Os 1025 Pokémon com busca, filtro por tipo, status, fraquezas e evoluções, em JavaScript puro consumindo a PokéAPI.",
     techs: ["JavaScript", "CSS", "API REST"],
     image: pokedex,
     demo: "https://pokedex-rho-khaki-63.vercel.app",
