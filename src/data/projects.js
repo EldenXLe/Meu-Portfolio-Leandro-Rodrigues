@@ -3,8 +3,21 @@ import caderneta from "../assets/images/projects/caderneta.png";
 import loja from "../assets/images/projects/lojaMateriais.png";
 import restaurante from "../assets/images/projects/Restaurante.png";
 import pokedex from "../assets/images/projects/pokedex.png";
+import arquivoMalharia from "../assets/images/projects/arquivoMalharia.png";
 
+// demo e github são opcionais: sem eles, o card mostra `note` no lugar dos links
 const projects = [
+  {
+    id: "arquivo-malharia",
+    title: "Arquivo Malharia",
+    kind: "App desktop",
+    description:
+      "Sistema offline para a malharia onde trabalho na TI: clientes com dados fiscais, fichas técnicas com custo calculado, pedidos impressos e backup, com instalador para Windows.",
+    techs: ["Electron", "JavaScript", "Node.js", "SQLite", "pdf.js", "ExcelJS"],
+    image: arquivoMalharia,
+    place: "Aplicativo para Windows",
+    note: "Projeto interno, código privado. Tela com dados fictícios.",
+  },
   {
     id: "financeflow",
     title: "FinanceFlow",
